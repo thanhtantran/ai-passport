@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="asset-pack-name-contract.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="asset-pack-name-contract.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # A Packed Asset Name Is a Contract Between the Packer and the Firmware

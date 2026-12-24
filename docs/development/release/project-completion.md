@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="project-completion.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="project-completion.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Project Completion
@@ -219,7 +219,7 @@ commit, push, tag, and release.
    separately. The workflow sets the default release title to the version/tag
    name; after the release is up, refine it to the project feature name plus the
    version number.
-6. Write release notes in English (and a Simplified Chinese version where the
+6. Write release notes in English (and a Vietnamese version where the
    project is bilingual) covering what is new, how to build, and how to use.
 7. Verify the released full build on hardware (see
    [Post-release hardware verification](#post-release-hardware-verification)).
@@ -279,7 +279,7 @@ Decide where each learning belongs before submitting:
 2. Compare the fork to upstream to find the `docs/` differences.
 3. Extract and route the reusable experience.
 4. Write a single entry under `docs/reference/<username>/` (one `.md` file plus
-   its `.zh_CN.md` peer), named after the entry's content summary in
+   its `.vi.md` peer), named after the entry's content summary in
    lowercase-kebab-case, and link it from the experience index.
 5. Present the change for review, then commit, push to the fork, and open a PR
    only after explicit approval.
@@ -302,7 +302,7 @@ driven by the `plays-archive` skill.
 
 1. Confirm consent and a GitHub channel (GitHub MCP, a GitHub skill, or `gh`).
 2. Generate a bilingual AI-functional summary under the repository-relative
-   `docs/reference/<username>/<app-name>/` (`README.md` / `.zh_CN.md`), merging
+   `docs/reference/<username>/<app-name>/` (`README.md` / `.vi.md`), merging
    the root README when one exists, and register it in both language versions
    of `docs/reference/README.md`.
 3. Record the publish metadata — the bilingual title and description and the
@@ -365,7 +365,7 @@ application is registered where it is developed.
   when the change is meant to go upstream.
 - Follow the repository language rule: root `README.md` may use any language and
   have multiple language versions; every other maintained Markdown uses English
-  at the default `.md` path and Simplified Chinese at the paired `.zh_CN.md`,
+  at the default `.md` path and Vietnamese at the paired `.vi.md`,
   aligned in the same change.
 
 ### Steps

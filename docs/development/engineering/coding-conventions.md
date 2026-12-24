@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="coding-conventions.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="coding-conventions.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Coding Conventions

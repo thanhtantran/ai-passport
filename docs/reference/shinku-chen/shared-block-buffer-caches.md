@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="shared-block-buffer-caches.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="shared-block-buffer-caches.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Shared Block Buffers Need One Owner

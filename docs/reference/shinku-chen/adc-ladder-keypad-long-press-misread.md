@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="adc-ladder-keypad-long-press-misread.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="adc-ladder-keypad-long-press-misread.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # An ADC Ladder Keypad Can Read a Long Press as Another Key

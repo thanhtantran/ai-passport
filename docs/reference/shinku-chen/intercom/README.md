@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Pocket Intercom
@@ -92,7 +92,7 @@ the middleman, and audio crosses the Bluetooth link as Opus at roughly 3 KB/s.
   magic re-sync rule; types are PCM `0x01`, text `0x02`, control `0x03`, event
   `0x04`, Opus `0x05`. The authoritative document lives in this repository at
   `docs/development/engineering/intercom-wire-protocol.md` (English) and
-  `.zh_CN.md`.
+  `.vi.md`.
 - **Audio uplink**: Opus at 16 kHz mono, 60 ms frames (960 samples), complexity 0
   and DTX, about 3 KB/s — roughly a tenth of raw PCM. Encoding runs on static
   task stacks, and a PCM path remains as a fallback frame type.

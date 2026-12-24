@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # DRACU-RIOT! Reader
@@ -23,8 +23,8 @@ whose source is a linear page table rather than scene files.
   place the government lets humans and vampires live together. Volume: 52,787
   script pages, about 1.14 million Chinese characters, 54 choice points, 62
   chapter entries, 244 event CGs and 85 backgrounds, all offline. The published
-  Chinese description is the same text in Simplified Chinese (see the Chinese peer
-  of this page).
+  description is recorded in the [Vietnamese peer](README.vi.md) of this
+  page.
 - **Source**: `https://github.com/Shinku-Chen/ai-passport/tree/feature/dracu-riot`
 - **Cover**: `dracu-riot-cover.png`, PNG, 480 × 640 (3:4), portrait key visual of the
   five heroines. Recorded as publish metadata only; not committed here.

@@ -92,6 +92,10 @@ run_static_checks() {
             tests/test_demo_navigation.c main/demo_navigation.c \
             -o "${test_dir}/test_demo_navigation"
         "${test_dir}/test_demo_navigation"
+        "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Imain \
+            tests/test_ble_scan_model.c main/ble_scan_model.c \
+            -o "${test_dir}/test_ble_scan_model"
+        "${test_dir}/test_ble_scan_model"
     fi
     # key_guard.h is reusable; test its behaviour whenever a branch keeps it.
     if [[ -f main/key_guard.h ]]; then
@@ -136,7 +140,7 @@ run_static_checks() {
         -o "${test_dir}/test_bsp_audio_recovery"
     "${test_dir}/test_bsp_audio_recovery"
     if [[ "${demo_present}" == 1 ]]; then
-        for demo in audio low_power ble wifi; do
+        for demo in audio low_power ble ble_scan wifi; do
             "${CC:-cc}" -std=c11 -Wall -Wextra -Werror \
                 -ffunction-sections -fdata-sections -Itests/demo_stubs -Imain \
                 "tests/test_demo_${demo}_runtime.c" "${dead_strip_flag}" \

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-pool-budget-without-psram.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-pool-budget-without-psram.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # LVGL Memory Pool Budgeting on ESP32-C3 (No PSRAM)

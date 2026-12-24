@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-pool-and-glyph-coverage.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-pool-and-glyph-coverage.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Sizing the LVGL Pool and Proving CJK Glyph Coverage

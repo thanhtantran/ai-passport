@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-cjk-font-subsets.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-cjk-font-subsets.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # CJK Bitmap Font Subsets for LVGL 9

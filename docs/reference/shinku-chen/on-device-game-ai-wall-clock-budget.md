@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="on-device-game-ai-wall-clock-budget.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="on-device-game-ai-wall-clock-budget.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Wall-clock Budgets for On-Device Game AI

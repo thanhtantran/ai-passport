@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="packed-visual-novel-data.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="packed-visual-novel-data.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Packing a Visual Novel Into One Flash-Mapped Blob

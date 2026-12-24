@@ -70,13 +70,13 @@ class VendoredDocumentationTest(unittest.TestCase):
             errors = self.document_errors([path])
         self.assertEqual(len(errors), 2)
         self.assertTrue(any("missing link target" in error for error in errors))
-        self.assertTrue(any("missing Simplified Chinese peer" in error for error in errors))
+        self.assertTrue(any("missing Vietnamese peer" in error for error in errors))
 
     def test_explicit_root_exempts_nested_links_and_language_rules(self) -> None:
         files = [
             self.document("components/vendor_audio/README.md"),
             self.document("components/vendor_audio/docs/manual.md", "# 上游文档\n"),
-            self.document("components/vendor_audio/docs/other.zh_CN.md", "# 上游中文\n"),
+            self.document("components/vendor_audio/docs/other.vi.md", "# 上游中文\n"),
         ]
         self.assertEqual(self.document_errors(files), [])
 
@@ -95,8 +95,8 @@ class VendoredDocumentationTest(unittest.TestCase):
 
     def test_valid_first_party_pair_and_links_still_pass(self) -> None:
         files = [
-            self.document("docs/guide.md", "[简体中文](guide.zh_CN.md)\n# Guide\n"),
-            self.document("docs/guide.zh_CN.md", "[English](guide.md)\n# 指南\n"),
+            self.document("docs/guide.md", "[Tiếng Việt](guide.vi.md)\n# Guide\n"),
+            self.document("docs/guide.vi.md", "[English](guide.md)\n# 指南\n"),
         ]
         self.assertEqual(self.document_errors(files), [])
 
@@ -210,16 +210,16 @@ class RootMarkdownLanguageTest(unittest.TestCase):
     def test_root_agents_requires_english_and_chinese_peer(self) -> None:
         agents = self.document("AGENTS.md", "# 仓库规范\n")
         errors = self.language_errors([agents])
-        self.assertTrue(any("missing Simplified Chinese peer AGENTS.zh_CN.md" in error for error in errors))
+        self.assertTrue(any("missing Vietnamese peer AGENTS.vi.md" in error for error in errors))
         self.assertTrue(any("default Markdown must use English prose" in error for error in errors))
 
         files = [
             self.document(
                 "AGENTS.md",
-                '<a href="AGENTS.zh_CN.md">简体中文</a>\n# Repository Guidelines\n',
+                '<a href="AGENTS.vi.md">Tiếng Việt</a>\n# Repository Guidelines\n',
             ),
             self.document(
-                "AGENTS.zh_CN.md",
+                "AGENTS.vi.md",
                 '<a href="AGENTS.md">English</a>\n# AI 仓库规范\n',
             ),
         ]
@@ -227,7 +227,7 @@ class RootMarkdownLanguageTest(unittest.TestCase):
 
     def test_root_multilingual_links_must_be_reciprocal(self) -> None:
         chinese = self.document("README.md", '<a href="README.en_US.md">English</a>\n')
-        english = self.document("README.en_US.md", '<a href="README.md">简体中文</a>\n')
+        english = self.document("README.en_US.md", '<a href="README.md">Tiếng Việt</a>\n')
         self.assertEqual(self.language_errors([chinese, english]), [])
 
         english.write_text("# English\n", encoding="utf-8")
@@ -238,15 +238,15 @@ class RootMarkdownLanguageTest(unittest.TestCase):
         files = [
             self.document(
                 "README.md",
-                '<a href="README.en_US.md">English</a> · <a href="README.zh_CN.md">简体中文</a>\n',
+                '<a href="README.en_US.md">English</a> · <a href="README.vi.md">Tiếng Việt</a>\n',
             ),
             self.document(
                 "README.en_US.md",
-                '<a href="README.md">简体中文</a> · <a href="README.zh_CN.md">简体中文</a>\n',
+                '<a href="README.md">Tiếng Việt</a> · <a href="README.vi.md">Tiếng Việt</a>\n',
             ),
             self.document(
-                "README.zh_CN.md",
-                '<a href="README.md">简体中文</a> · <a href="README.en_US.md">English</a>\n',
+                "README.vi.md",
+                '<a href="README.md">Tiếng Việt</a> · <a href="README.en_US.md">English</a>\n',
             ),
         ]
         self.assertEqual(self.language_errors(files), [])
@@ -255,17 +255,17 @@ class RootMarkdownLanguageTest(unittest.TestCase):
         sets = [
             {"README.md": "# 项目\n"},
             {
-                "README.md": '<a href="README.zh_CN.md">简体中文</a>\n',
-                "README.zh_CN.md": '<a href="README.md">简体中文</a>\n',
+                "README.md": '<a href="README.vi.md">Tiếng Việt</a>\n',
+                "README.vi.md": '<a href="README.md">Tiếng Việt</a>\n',
             },
             {
                 "README.md": '<a href="README.en_US.md">English</a>\n',
-                "README.en_US.md": '<a href="README.md">简体中文</a>\n',
+                "README.en_US.md": '<a href="README.md">Tiếng Việt</a>\n',
             },
             {
-                "README.md": '<a href="README.zh_CN.md">简体中文</a> · <a href="README.en_US.md">English</a>\n',
-                "README.zh_CN.md": '<a href="README.md">简体中文</a>\n',
-                "README.en_US.md": '<a href="README.md">简体中文</a>\n',
+                "README.md": '<a href="README.vi.md">Tiếng Việt</a> · <a href="README.en_US.md">English</a>\n',
+                "README.vi.md": '<a href="README.md">Tiếng Việt</a>\n',
+                "README.en_US.md": '<a href="README.md">Tiếng Việt</a>\n',
             },
         ]
         for content in sets:
@@ -320,8 +320,8 @@ class CommunityDocumentLinksTest(unittest.TestCase):
         files = []
         for name in sorted(CHECKS.COMMUNITY_DOCUMENT_NAMES):
             peer = (
-                name.removesuffix(".zh_CN.md") + ".md"
-                if name.endswith(".zh_CN.md") else name.removesuffix(".md") + ".zh_CN.md"
+                name.removesuffix(".vi.md") + ".md"
+                if name.endswith(".vi.md") else name.removesuffix(".md") + ".vi.md"
             )
             files.append(self.document(f".github/{name}", f"[Language](/.github/{peer})\n"))
         errors = self.errors(files)
@@ -332,18 +332,18 @@ class CommunityDocumentLinksTest(unittest.TestCase):
     def test_original_html_switch_is_rejected_despite_existing_peer(self) -> None:
         page = self.document(
             ".github/CODE_OF_CONDUCT.md",
-            '<p align="right"><a href="CODE_OF_CONDUCT.zh_CN.md">Language</a></p>\n',
+            '<p align="right"><a href="CODE_OF_CONDUCT.vi.md">Language</a></p>\n',
         )
-        self.document(".github/CODE_OF_CONDUCT.zh_CN.md", "# Translation\n")
+        self.document(".github/CODE_OF_CONDUCT.vi.md", "# Translation\n")
         errors = self.errors([page])
         self.assertTrue(any("language switch must use a Markdown link" in error for error in errors))
         self.assertTrue(any("repository-root path" in error for error in errors))
 
     def test_wrong_directory_and_fixed_upstream_switches_are_rejected(self) -> None:
         for target in (
-            "CODE_OF_CONDUCT.zh_CN.md",
-            "/CODE_OF_CONDUCT.zh_CN.md",
-            "https://github.com/FoloToy/ai-passport/blob/main/.github/CODE_OF_CONDUCT.zh_CN.md",
+            "CODE_OF_CONDUCT.vi.md",
+            "/CODE_OF_CONDUCT.vi.md",
+            "https://github.com/FoloToy/ai-passport/blob/main/.github/CODE_OF_CONDUCT.vi.md",
         ):
             with self.subTest(target=target):
                 page = self.document(".github/CODE_OF_CONDUCT.md", f"[Language]({target})\n")
@@ -351,7 +351,7 @@ class CommunityDocumentLinksTest(unittest.TestCase):
 
     def test_root_target_still_requires_a_real_file(self) -> None:
         page = self.document(
-            ".github/SUPPORT.md", "[Language](/.github/SUPPORT.zh_CN.md)\n"
+            ".github/SUPPORT.md", "[Language](/.github/SUPPORT.vi.md)\n"
         )
         errors = self.errors([page])
         CHECKS.check_markdown_links([page], errors)
@@ -360,8 +360,8 @@ class CommunityDocumentLinksTest(unittest.TestCase):
 
     def test_language_switch_allows_markdown_titles_and_angle_targets(self) -> None:
         for target in (
-            '/.github/SUPPORT.zh_CN.md "Chinese"',
-            '</.github/SUPPORT.zh_CN.md> "Chinese"',
+            '/.github/SUPPORT.vi.md "Chinese"',
+            '</.github/SUPPORT.vi.md> "Chinese"',
         ):
             with self.subTest(target=target):
                 page = self.document(".github/SUPPORT.md", f"\nEnglish | [Language]({target})\n")
@@ -369,9 +369,9 @@ class CommunityDocumentLinksTest(unittest.TestCase):
 
     def test_markdown_switch_inside_raw_html_is_rejected(self) -> None:
         for content in (
-            '<p align="right">\n[Language](/.github/SUPPORT.zh_CN.md)\n</p>\n',
-            '<p>[Language](/.github/SUPPORT.zh_CN.md)</p>\n',
-            '<!-- [Language](/.github/SUPPORT.zh_CN.md) -->\n',
+            '<p align="right">\n[Language](/.github/SUPPORT.vi.md)\n</p>\n',
+            '<p>[Language](/.github/SUPPORT.vi.md)</p>\n',
+            '<!-- [Language](/.github/SUPPORT.vi.md) -->\n',
         ):
             with self.subTest(content=content):
                 page = self.document(".github/SUPPORT.md", content)
@@ -389,14 +389,14 @@ class CommunityDocumentLinksTest(unittest.TestCase):
         ):
             with self.subTest(link=link):
                 page = self.document(
-                    ".github/SUPPORT.md", "[Language](/.github/SUPPORT.zh_CN.md)\n\n" + link
+                    ".github/SUPPORT.md", "[Language](/.github/SUPPORT.vi.md)\n\n" + link
                 )
                 self.assertTrue(any("repository-root path" in error for error in self.errors([page])))
 
     def test_root_links_external_links_and_fragments_are_allowed(self) -> None:
         page = self.document(
             ".github/CONTRIBUTING.md",
-            "[Language](/.github/CONTRIBUTING.zh_CN.md)\n\n"
+            "[Language](/.github/CONTRIBUTING.vi.md)\n\n"
             "[Guide](/docs/README.md) [Rules](/AGENTS.md) [License](/LICENSE)\n"
             "[Security](/.github/SECURITY.md#reporting-a-vulnerability)\n"
             "[Site](https://example.com) [Mail](mailto:security@example.com) [Top](#top)\n",
@@ -406,7 +406,7 @@ class CommunityDocumentLinksTest(unittest.TestCase):
     def test_root_reference_links_and_external_attribution_are_allowed(self) -> None:
         page = self.document(
             ".github/CODE_OF_CONDUCT.md",
-            "[Language](/.github/CODE_OF_CONDUCT.zh_CN.md)\n\n"
+            "[Language](/.github/CODE_OF_CONDUCT.vi.md)\n\n"
             "[Security][security] [Upstream][attribution]\n\n"
             '[security]: </.github/SECURITY.md> "Security policy"\n'
             "[attribution]: https://github.com/mozilla/diversity\n",
@@ -422,26 +422,26 @@ class CommunityDocumentLinksTest(unittest.TestCase):
         ):
             with self.subTest(link=link):
                 page = self.document(
-                    ".github/SUPPORT.md", "[Language](/.github/SUPPORT.zh_CN.md)\n\n" + link
+                    ".github/SUPPORT.md", "[Language](/.github/SUPPORT.vi.md)\n\n" + link
                 )
                 self.assertTrue(any("must not hardcode" in error for error in self.errors([page])))
         page = self.document(
             ".github/SECURITY.md",
-            "[Language](/.github/SECURITY.zh_CN.md)\n\n"
+            "[Language](/.github/SECURITY.vi.md)\n\n"
             "[Report](https://github.com/FoloToy/ai-passport/security/advisories/new)\n",
         )
         self.assertEqual(self.errors([page]), [])
 
     def test_other_documents_and_pr_template_keep_their_own_context(self) -> None:
         files = [
-            self.document("docs/README.md", "[Language](README.zh_CN.md)\n"),
-            self.document(".github/PULL_REQUEST_TEMPLATE.md", "[Language](PULL_REQUEST_TEMPLATE.zh_CN.md)\n"),
+            self.document("docs/README.md", "[Language](README.vi.md)\n"),
+            self.document(".github/PULL_REQUEST_TEMPLATE.md", "[Language](PULL_REQUEST_TEMPLATE.vi.md)\n"),
         ]
         self.assertEqual(self.errors(files), [])
 
     def test_main_runs_community_link_guard(self) -> None:
         page = self.document(
-            ".github/SECURITY.md", '<a href="SECURITY.zh_CN.md">Language</a>\n'
+            ".github/SECURITY.md", '<a href="SECURITY.vi.md">Language</a>\n'
         )
         with (
             patch.object(CHECKS, "git_files", return_value=[page]),

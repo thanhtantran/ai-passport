@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-flush-path-frame-capture.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-flush-path-frame-capture.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Capturing the Real Screen from the LVGL Flush Path

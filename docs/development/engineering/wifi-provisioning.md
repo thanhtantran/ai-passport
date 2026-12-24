@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="wifi-provisioning.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="wifi-provisioning.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Wi-Fi Connection via Bluetooth Provisioning
@@ -18,7 +18,7 @@ networking for applications that do not need it.
 ## Mini program name
 
 Use the companion mini program identified by the
-[exact Chinese search name](wifi-provisioning.zh_CN.md#mini-program-name).
+[exact Chinese search name](wifi-provisioning.vi.md#mini-program-name).
 Keep that name unchanged in setup instructions rather than inventing a
 translated search name. It is the mini program's name, not the device's BLE
 advertising name. The reference firmware advertises as `BLUFI_FoloPassport`.

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="cjk-line-pitch-from-font-metrics.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="cjk-line-pitch-from-font-metrics.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Deriving CJK Line Pitch from Font Metrics, Not from the Em Size

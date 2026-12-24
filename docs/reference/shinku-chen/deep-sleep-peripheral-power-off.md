@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="deep-sleep-peripheral-power-off.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="deep-sleep-peripheral-power-off.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Shutting Down On-Board Peripherals Before Deep-Sleep

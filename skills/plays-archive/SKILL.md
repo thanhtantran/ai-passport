@@ -4,7 +4,7 @@ description: After a firmware release, archive the published application into th
 ---
 
 <p align="right">
-  <a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Archive an Application to Reference
@@ -70,7 +70,7 @@ actually owns one.
 First collect the metadata the developer filled in when publishing to the
 community (bilingual title, bilingual description, and the source address they
 submitted), then write `docs/reference/<username>/<app-name>/README.md` and its paired
-`.zh_CN.md` as an AI-generated functional summary for later querying (not a
+`.vi.md` as an AI-generated functional summary for later querying (not a
 publishing artifact). Record:
 
 - **Publish title and description**: the bilingual title and description the
@@ -87,7 +87,7 @@ publishing artifact). Record:
 If the root README exists, merge its content into the summary rather than
 ignoring the human-facing description.
 
-Write the default `.md` in English and the `.zh_CN.md` in Simplified Chinese,
+Write the default `.md` in English and the `.vi.md` in Vietnamese,
 aligned in the same change. Register the application in both language versions
 of `docs/reference/README.md` so the archive can be discovered from the index.
 

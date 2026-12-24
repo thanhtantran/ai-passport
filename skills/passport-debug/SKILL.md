@@ -3,7 +3,7 @@ name: passport-debug
 description: Diagnose FoloToy AI Passport runtime failures from logs and symptoms such as reboot, stack fault, watchdog, blank text, black screen, or missing audio. Implement a fix only when requested; not for toolchain installation problems.
 ---
 
-<p align="right"><a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong></p>
 
 # Diagnose Firmware Failures
 

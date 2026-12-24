@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="firmware-layout.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="firmware-layout.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Firmware Layout

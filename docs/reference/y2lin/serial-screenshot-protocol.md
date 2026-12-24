@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="serial-screenshot-protocol.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="serial-screenshot-protocol.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Implementing the FAP_SCREENSHOT_V1 Serial Screenshot Protocol

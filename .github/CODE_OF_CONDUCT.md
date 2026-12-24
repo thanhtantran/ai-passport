@@ -1,4 +1,4 @@
-English | [简体中文](/.github/CODE_OF_CONDUCT.zh_CN.md)
+English | [Tiếng Việt](/.github/CODE_OF_CONDUCT.vi.md)
 
 # Contributor Covenant Code of Conduct
 

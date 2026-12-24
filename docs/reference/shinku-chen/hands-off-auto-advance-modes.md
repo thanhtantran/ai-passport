@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="hands-off-auto-advance-modes.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="hands-off-auto-advance-modes.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Hands-Off Auto-Advance: Pace from the End of the Text, and Count It as Activity

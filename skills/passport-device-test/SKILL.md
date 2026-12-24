@@ -3,7 +3,7 @@ name: passport-device-test
 description: Guide authorized flashing and on-device acceptance of FoloToy AI Passport firmware, including device discovery and bounded serial observation. Use for explicit device-test or flash requests, not merely because a build succeeded.
 ---
 
-<p align="right"><a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong></p>
 
 # Flash and Test on the Device
 

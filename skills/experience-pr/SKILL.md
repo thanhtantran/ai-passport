@@ -4,7 +4,7 @@ description: After a firmware release, collect reusable development experience a
 ---
 
 <p align="right">
-  <a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Collect Development Experience and Submit a PR
@@ -109,17 +109,17 @@ customization to the upstream PR.
 ## Write the experience entry
 
 Each experience capture may produce **one or more** entries, each as its own
-`.md` file with its paired `.zh_CN.md` under `docs/reference/<username>/`,
+`.md` file with its paired `.vi.md` under `docs/reference/<username>/`,
 named after the entry's content summary in lowercase-kebab-case (for example
 `audio-compression-trade-offs.md`), where `<username>` is the contributing
 developer's GitHub username (lowercase-kebab-case) grouping that developer's
 entries together. This repository requires English at the default `.md` path and a
-paired `.zh_CN.md`, with reciprocal language links and no Chinese prose in the
+paired `.vi.md`, with reciprocal language links and no Chinese prose in the
 English file. Link each new entry from the index at
 `docs/reference/README.md`.
 
 A developer is not limited to one entry. The archive holds **one or more entries
-per developer**, each as its own `.md` file (with its paired `.zh_CN.md`) under
+per developer**, each as its own `.md` file (with its paired `.vi.md`) under
 that developer's folder. Capture each reusable, post-release learning as a new
 entry rather than merging it into an existing one, so each entry stays a single,
 self-contained topic.

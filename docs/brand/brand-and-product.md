@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="brand-and-product.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="brand-and-product.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Brand and Product Information

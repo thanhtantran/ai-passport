@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-font-format-and-glyph-coverage.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-font-format-and-glyph-coverage.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # LVGL Font Format Traps and Glyph-Coverage Gates

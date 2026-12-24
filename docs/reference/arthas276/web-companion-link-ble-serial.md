@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="web-companion-link-ble-serial.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="web-companion-link-ble-serial.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # A Web Companion Link over Web Bluetooth and Web Serial

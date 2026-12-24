@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="two-device-ble-link.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="two-device-ble-link.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Two-Device BLE Link Between AI Passport Boards (No PSRAM)

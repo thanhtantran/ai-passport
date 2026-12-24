@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="asset-pack-field-drift.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="asset-pack-field-drift.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Asset Packs: Make a Field Drift Fail Loudly

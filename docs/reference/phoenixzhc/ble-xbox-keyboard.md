@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="ble-xbox-keyboard.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="ble-xbox-keyboard.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # AI Passport BLE Xbox Controller and Keyboard Integration Lessons

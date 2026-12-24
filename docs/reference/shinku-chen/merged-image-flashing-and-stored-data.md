@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="merged-image-flashing-and-stored-data.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="merged-image-flashing-and-stored-data.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # What Flashing a Merged Image Does to Stored Data

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="fork-guide.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="fork-guide.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Fork Workflow
@@ -31,7 +31,7 @@ feature branch, and do not reduce the `main` catalog to a list of links.
 The root README may use any language and have any number of language versions;
 when multiple versions exist, keep their language links valid and reciprocal.
 Other root Markdown, including `AGENTS.md`, still follows the normal English
-default and Simplified Chinese companion rule.
+default and Vietnamese companion rule.
 
 ## Fork rules
 
@@ -45,4 +45,4 @@ Use `docs/assets/` for architecture notes, product design, and images that suppl
 
 Documentation and experience follow the same split. Fork-specific product customization (architecture notes, product design, fork-only assets) stays in the fork under `docs/assets/` and is not proposed back upstream. General, upstream-benefiting documentation or experience improvements — durable facts, reusable interfaces, build or release-flow improvements that help any AI Passport user — are submitted back upstream as a pull request. Application archives under the repository-relative `docs/reference/<username>/<app-name>/` and post-release experience notes under `docs/reference/<username>/` belong upstream and are proposed back as pull requests. Use the `experience-pr` and `plays-archive` skills for post-release work; see `docs/development/release/project-completion.md`.
 
-All fork documentation follows the repository language rule: English at the default `.md` path and Simplified Chinese at `.zh_CN.md`, with reciprocal switches.
+All fork documentation follows the repository language rule: English at the default `.md` path and Vietnamese at `.vi.md`, with reciprocal switches.

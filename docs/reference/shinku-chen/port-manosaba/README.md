@@ -1,4 +1,4 @@
-<p align="right"><strong>English</strong> · <a href="README.zh_CN.md">简体中文</a></p>
+<p align="right"><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
 
 # Mahou Shojo no Majo Saiban reader
 

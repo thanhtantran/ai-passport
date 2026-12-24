@@ -1,4 +1,4 @@
-English | [简体中文](/.github/SUPPORT.zh_CN.md)
+English | [Tiếng Việt](/.github/SUPPORT.vi.md)
 
 # Support
 

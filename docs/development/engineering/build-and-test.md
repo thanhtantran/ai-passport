@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="build-and-test.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="build-and-test.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Build and Test
@@ -169,6 +169,15 @@ Use the unified validation entry point:
 ./tools/validate.sh --static    # repository checks, glyph coverage, workflows, links, secrets, host tests
 ./tools/validate.sh --firmware  # build, merge-bin, offsets, and configured layout
 ./tools/validate.sh             # complete gate; requires an activated ESP-IDF environment
+```
+
+On Windows PowerShell, use the equivalent entry point with the same modes and
+`ACTIONLINT` / `ACTIONLINT_BIN` / `CC` variables:
+
+```powershell
+.	oolsalidate.ps1 --static    # repository checks, glyph coverage, workflows, links, secrets, host tests
+.	oolsalidate.ps1 --firmware  # build, merge-bin, offsets, and configured layout
+.	oolsalidate.ps1             # complete gate; run inside an activated ESP-IDF 5.5.3 terminal
 ```
 
 CI calls the same script. Fix the shared script or environment if local and CI behavior differs; do not duplicate command sequences in workflows.

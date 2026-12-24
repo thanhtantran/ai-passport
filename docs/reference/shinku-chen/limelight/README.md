@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # limelight lemonade jam
@@ -17,7 +17,7 @@ upstream project as their source.
 ## Publish information
 
 - **Title**: `limelight lemonade jam — visual novel reader` (the localized title used for
-the submission is recorded in the Chinese version of this page, `README.zh_CN.md`)
+the submission is recorded in the Vietnamese version of this page, `README.vi.md`)
 - **Description**: the submitted English copy:
 
   > The complete *limelight lemonade jam* visual novel, ported to AI Passport so the

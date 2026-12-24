@@ -3,7 +3,7 @@ name: passport-develop
 description: Implement or extend a FoloToy AI Passport application from a user requirement, coordinating implementation, validation, and device-test handoff. Not for advice-only questions, log-only diagnosis, or publishing.
 ---
 
-<p align="right"><a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong></p>
 
 # Develop an AI Passport Application
 

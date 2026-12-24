@@ -10,6 +10,8 @@ idf_component_register(
          "demo_radio.c"
          "demo_wifi.c"
          "demo_ble.c"
+         "demo_ble_scan.c"
+         "ble_scan_model.c"
          "demo_low_power.c"
     INCLUDE_DIRS "."
     REQUIRES bsp bt esp_event esp_hw_support esp_netif esp_timer esp_wifi nvs_flash

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="visual-novel-story-graph-verification.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="visual-novel-story-graph-verification.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Verifying a Ported Visual Novel's Story Graph

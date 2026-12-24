@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # CHEER Pocket Praise Spirit
@@ -8,7 +8,7 @@ A pocket praise spirit you wear: press OK and it hands you one warm, specific pr
 
 ## Publish information
 
-- **Title**: CHEER Pocket Praise Spirit (published in the community library under its Chinese title, recorded in the [Simplified Chinese peer](README.zh_CN.md))
+- **Title**: CHEER Pocket Praise Spirit (published in the community library under its Chinese title, recorded in the [Vietnamese peer](README.vi.md))
 - **Community listing**: <https://ai-passport.folotoy.cn/plays/?slug=cheer>
 - **Published description**:
 

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="idle-power-stages-and-wake-guards.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="idle-power-stages-and-wake-guards.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Idle Power Stages and Wake Guards

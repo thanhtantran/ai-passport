@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="CI-validation.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="CI-validation.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Pull Request Validation

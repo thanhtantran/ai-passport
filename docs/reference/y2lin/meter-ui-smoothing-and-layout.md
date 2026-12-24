@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="meter-ui-smoothing-and-layout.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="meter-ui-smoothing-and-layout.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Sound-Meter UI: Smoothing, Anchors, and Stray Blocks

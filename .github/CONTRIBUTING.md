@@ -1,4 +1,4 @@
-English | [简体中文](/.github/CONTRIBUTING.zh_CN.md)
+English | [Tiếng Việt](/.github/CONTRIBUTING.vi.md)
 
 # Contributing
 

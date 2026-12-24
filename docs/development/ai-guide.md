@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="ai-guide.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="ai-guide.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # AI Agent Development Guide

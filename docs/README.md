@@ -1,4 +1,4 @@
-**English** · [简体中文](/docs/README.zh_CN.md)
+**English** · [Tiếng Việt](/docs/README.vi.md)
 
 <h1 align="center">FoloToy AI PASSPORT</h1>
 
@@ -192,7 +192,7 @@ docs/                    Project docs, changelog, engineering/contribution rules
 sdkconfig.defaults       ESP32-C3, USB console, Flash, and LVGL defaults
 partitions.csv           Minimal default: NVS, PHY data, and one factory application
 dependencies.lock        Reproducible ESP-IDF Managed Component resolution
-AGENTS.md / AGENTS.zh_CN.md  Mandatory AI-agent entry point (English / Simplified Chinese)
+AGENTS.md / AGENTS.vi.md  Mandatory AI-agent entry point (English / Vietnamese)
 LICENSE                  Repository license
 ```
 

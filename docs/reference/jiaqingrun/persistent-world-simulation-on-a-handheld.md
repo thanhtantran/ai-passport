@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="persistent-world-simulation-on-a-handheld.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="persistent-world-simulation-on-a-handheld.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Keeping a Persistent World Alive on a Three-Key Handheld

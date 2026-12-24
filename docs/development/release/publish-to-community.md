@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="publish-to-community.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="publish-to-community.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Publish to the AI Passport Community
@@ -20,7 +20,7 @@ The workflow is driven by the official publisher skill. Running the prompt once 
 
 ## Reproduce the bundled prompt
 
-To run the publishing workflow, copy the prompt to your AI assistant. The paste-ready prompt is reproduced verbatim in the Simplified Chinese peer [`publish-to-community.zh_CN.md`](publish-to-community.zh_CN.md); it requests installing the assistant at `https://ai-passport.folotoy.cn/skills/folotoy-ai-passport-publisher.zip`, then inspecting the project, preparing bilingual title and description, choosing a cover, resolving the HTTPS Git source, authorizing through the official site, and confirming every field before uploading.
+To run the publishing workflow, copy the prompt to your AI assistant. The paste-ready prompt is reproduced verbatim in the Vietnamese peer [`publish-to-community.vi.md`](publish-to-community.vi.md); it requests installing the assistant at `https://ai-passport.folotoy.cn/skills/folotoy-ai-passport-publisher.zip`, then inspecting the project, preparing bilingual title and description, choosing a cover, resolving the HTTPS Git source, authorizing through the official site, and confirming every field before uploading.
 
 The skill's `SKILL.md` defines the exact workflow: inspect the project, prepare bilingual title and description, resolve the HTTPS Git source, prepare and validate a cover, authorize through the official site, then preview every field and obtain approval before uploading.
 
@@ -83,7 +83,7 @@ Once the firmware is published, ask the developer whether to archive this applic
 into the upstream repository's [`docs/reference/`](../../reference/README.md) application
 archive. If they agree, generate an AI-generated functional summary for the application under
 the repository-relative `docs/reference/<username>/<app-name>/` (bilingual
-`README.md` / `.zh_CN.md`). The archive is
+`README.md` / `.vi.md`). The archive is
 **text-only**: record the cover image only by its file name and format as publish
 metadata, and do **not** commit the cover image into `docs/reference/` (see the convention in
 [`docs/reference/README.md`](../../reference/README.md)). Register the application

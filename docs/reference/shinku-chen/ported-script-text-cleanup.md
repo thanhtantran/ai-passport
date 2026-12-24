@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="ported-script-text-cleanup.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="ported-script-text-cleanup.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Cleaning a Ported Script Dataset Before It Reaches the Reader

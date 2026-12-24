@@ -241,3 +241,17 @@ int ble_gap_adv_start(uint8_t address_type, const void *address, int duration,
     return 0;
 }
 int ble_gap_adv_stop(void) { return 0; }
+unsigned test_ble_disc_starts, test_ble_disc_cancels;
+int test_ble_disc_result;
+int (*test_ble_disc_cb)(struct ble_gap_event *, void *);
+void *test_ble_disc_arg;
+int ble_gap_disc(uint8_t own_addr_type, int32_t duration_ms,
+    const struct ble_gap_disc_params *params,
+    int (*callback)(struct ble_gap_event *, void *), void *arg) {
+    (void)own_addr_type; (void)duration_ms; (void)params;
+    test_ble_disc_starts++;
+    test_ble_disc_cb = callback;
+    test_ble_disc_arg = arg;
+    return test_ble_disc_result;
+}
+int ble_gap_disc_cancel(void) { test_ble_disc_cancels++; return 0; }

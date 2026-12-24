@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="device-test-storage-images.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="device-test-storage-images.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Device-Test Storage Images

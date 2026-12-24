@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-chinese-fonts.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-chinese-fonts.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # LVGL Chinese Text: Integration and Troubleshooting

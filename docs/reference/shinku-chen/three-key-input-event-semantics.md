@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="three-key-input-event-semantics.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="three-key-input-event-semantics.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Three-Key Input Semantics: Only Clicks and Long Presses Are User Intent

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Dust of Worlds — God Simulator
@@ -13,7 +13,7 @@ blessings and answers to prayers, and the chronicle says what came of it.
 ## Publish information
 
 - **Title**: Dust of Worlds — God Simulator (published in the community library
-  under its Chinese title; recorded in the [Simplified Chinese peer](README.zh_CN.md))
+  under its Chinese title; recorded in the [Vietnamese peer](README.vi.md))
 - **Published description**:
 
   Turn AI Passport into a world that evolves on its own. It begins with a few

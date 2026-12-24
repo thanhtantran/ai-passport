@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="fap-screenshot-without-frame-buffer.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="fap-screenshot-without-frame-buffer.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Answering `FAP_SCREENSHOT_V1` Without a Spare Frame Buffer

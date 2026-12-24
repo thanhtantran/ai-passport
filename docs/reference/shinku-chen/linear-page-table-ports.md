@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="linear-page-table-ports.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="linear-page-table-ports.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Porting Games Whose Source Is a Linear Page Table

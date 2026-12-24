@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="file-issues.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="file-issues.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Filing Issues

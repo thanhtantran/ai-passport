@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="direct-rgb565-games.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="direct-rgb565-games.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Drawing games and animations directly into RGB565 buffers

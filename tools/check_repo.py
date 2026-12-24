@@ -18,7 +18,7 @@ MARKDOWN_REFERENCE_RE = re.compile(r"(?m)^ {0,3}\[[^\]]+\]:\s*(<[^>\n]+>|\S+)")
 COMMUNITY_DOCUMENT_NAMES = {
     f"{stem}{suffix}.md"
     for stem in ("CONTRIBUTING", "CODE_OF_CONDUCT", "SECURITY", "SUPPORT")
-    for suffix in ("", ".zh_CN")
+    for suffix in ("", ".vi")
 }
 CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
 SECRET_PATTERNS = {
@@ -28,7 +28,7 @@ SECRET_PATTERNS = {
 }
 ROOT_MARKDOWN_ALLOWLIST = {
     "AGENTS.md",
-    "AGENTS.zh_CN.md",
+    "AGENTS.vi.md",
     "README.md",
 }
 ROOT_README_RE = re.compile(r"README(?:\.[A-Za-z0-9_-]+)?\.md\Z")
@@ -104,7 +104,7 @@ def text_files() -> list[Path]:
 def check_required_files(errors: list[str]) -> None:
     required = (
         "AGENTS.md",
-        "AGENTS.zh_CN.md",
+        "AGENTS.vi.md",
         "docs/CHANGELOG.md",
         ".github/CONTRIBUTING.md",
         ".github/CODE_OF_CONDUCT.md",
@@ -173,9 +173,9 @@ def check_community_document_links(files: list[Path], errors: list[str]) -> None
             continue
         text = path.read_text(encoding="utf-8")
         peer = (
-            path.name.removesuffix(".zh_CN.md") + ".md"
-            if path.name.endswith(".zh_CN.md")
-            else path.stem + ".zh_CN.md"
+            path.name.removesuffix(".vi.md") + ".md"
+            if path.name.endswith(".vi.md")
+            else path.stem + ".vi.md"
         )
         expected = f"/.github/{peer}"
         # Keep the switch on the first nonempty line, outside raw HTML blocks
@@ -215,7 +215,7 @@ def check_community_document_links(files: list[Path], errors: list[str]) -> None
 def check_document_languages(
     files: list[Path], errors: list[str], vendored_roots: tuple[Path, ...] = ()
 ) -> None:
-    """Require an English default and a linked Simplified Chinese peer outside the root."""
+    """Require an English default and a linked Vietnamese peer outside the root."""
     markdown = {
         path for path in files
         if path.suffix.lower() == ".md" and not is_vendored_document(path, vendored_roots)
@@ -229,8 +229,8 @@ def check_document_languages(
         # The language exemption applies only to root README files.
         if path.parent == ROOT and ROOT_README_RE.fullmatch(path.name):
             continue
-        if name.endswith(".zh_CN.md"):
-            default_name = f"{name[:-len('.zh_CN.md')]}.md"
+        if name.endswith(".vi.md"):
+            default_name = f"{name[:-len('.vi.md')]}.md"
             default_path = path.with_name(default_name)
             if default_path not in markdown:
                 errors.append(
@@ -242,18 +242,18 @@ def check_document_languages(
                 )
             continue
 
-        chinese_name = f"{path.stem}.zh_CN.md"
-        chinese_path = path.with_name(chinese_name)
-        if chinese_path not in markdown:
+        vietnamese_name = f"{path.stem}.vi.md"
+        vietnamese_path = path.with_name(vietnamese_name)
+        if vietnamese_path not in markdown:
             errors.append(
-                f"{path.relative_to(ROOT).as_posix()}: missing Simplified Chinese peer {chinese_name}"
+                f"{path.relative_to(ROOT).as_posix()}: missing Vietnamese peer {vietnamese_name}"
             )
-        elif chinese_name not in opening:
+        elif vietnamese_name not in opening:
             errors.append(
-                f"{path.relative_to(ROOT).as_posix()}: missing top language link to {chinese_name}"
+                f"{path.relative_to(ROOT).as_posix()}: missing top language link to {vietnamese_name}"
             )
 
-        english_prose = text.replace("简体中文", "")
+        english_prose = text.replace("Tiếng Việt", "")
         match = CJK_RE.search(english_prose)
         if match:
             line = english_prose.count("\n", 0, match.start()) + 1

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="post-release-follow-up.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="post-release-follow-up.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Post-Release Follow-up for the AI Passport Publishing Flow

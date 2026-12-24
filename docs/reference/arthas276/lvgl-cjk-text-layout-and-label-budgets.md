@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="lvgl-cjk-text-layout-and-label-budgets.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="lvgl-cjk-text-layout-and-label-budgets.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # LVGL CJK Text Layout and Label Pixel Budgets

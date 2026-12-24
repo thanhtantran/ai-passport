@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="offline-cjk-subset-font-generation.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="offline-cjk-subset-font-generation.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Offline CJK Subset Font Generation

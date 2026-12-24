@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="CI-build-and-release.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="CI-build-and-release.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Automated Build and Release
@@ -50,7 +50,7 @@ release maintainer:
 2. Collects user-visible features, fixes, compatibility changes, and release-flow
    changes. Internal refactors, CI maintenance, typo fixes, and generated-file
    refreshes are omitted.
-3. Updates `docs/CHANGELOG.md` and `docs/CHANGELOG.zh_CN.md` together, places the
+3. Updates `docs/CHANGELOG.md` and `docs/CHANGELOG.vi.md` together, places the
    released entries under a `## <tag> - YYYY-MM-DD` heading, and leaves a fresh
    `Unreleased` section before committing the release preparation.
 
@@ -76,7 +76,7 @@ things:
 - **How to use**: how to flash the build (the browser flasher above) and the key
   interactions or hardware requirements of the release.
 
-Write the release notes in English (and a Simplified Chinese version where the
+Write the release notes in English (and a Vietnamese version where the
 project is bilingual) and link them from the GitHub/GitLab release. Derive the
 user-visible summary from the release-preparation changelog so the two remain
 consistent.

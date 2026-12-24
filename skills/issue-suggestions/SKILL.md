@@ -4,7 +4,7 @@ description: After a firmware release, gather the releasing developer's own impr
 ---
 
 <p align="right">
-  <a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Collect Suggestions and File Issues

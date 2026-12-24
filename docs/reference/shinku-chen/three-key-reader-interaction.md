@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="three-key-reader-interaction.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="three-key-reader-interaction.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Three-Key Reader Interaction on the AI Passport

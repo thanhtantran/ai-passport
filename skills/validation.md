@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="validation.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="validation.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Validate the Core Skills

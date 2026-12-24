@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="doc-conventions.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="doc-conventions.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Documentation Conventions
@@ -10,9 +10,9 @@ These rules apply equally to human contributors and AI agents. Documentation is 
 
 - The language exemption applies only to root README files. `README.md` may use any language, and any number of `README.<tag>.md` versions may coexist; when multiple versions exist, every language link must resolve to an existing file and be reciprocal.
 - Every other maintained Markdown document, including other root Markdown such as `AGENTS.md`, uses English at its default `name.md` path.
-- Simplified Chinese is provided at the paired path `name.zh_CN.md`.
+- Vietnamese is provided at the paired path `name.vi.md`.
 - For every such pair, both files begin with reciprocal language links. Keep their headings, facts, examples, safety warnings, and links aligned in the same change.
-- English default prose must not contain Chinese text. The `简体中文` switch label is the only allowed CJK text on such an English page.
+- English default prose must not contain Chinese text. The `Tiếng Việt` switch label is the only allowed CJK text on such an English page.
 - Code, commands, paths, URLs, identifiers, and data fields remain unchanged between translations where appropriate.
 - The repository check rejects an unpaired document, a missing language switch, or CJK prose in an English default file, except for root README files.
 
@@ -22,7 +22,7 @@ GitHub also renders `.github/CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`, and
 `SUPPORT` documents outside their file view. In both language versions, put a
 Markdown language switch on the first nonempty line, outside HTML blocks, with
 a repository-root path, for example
-`[简体中文](/.github/CODE_OF_CONDUCT.zh_CN.md)`, and use repository-root paths for
+`[Tiếng Việt](/.github/CODE_OF_CONDUCT.vi.md)`, and use repository-root paths for
 other internal links, such as `/docs/README.md`. Bare filenames in HTML language
 switches can lose the `.github/` directory in the repository overview. Do not
 hardcode the upstream owner or `main` into these document links: root-relative
@@ -59,7 +59,7 @@ fail validation. Do not implement these exceptions through `.gitignore`,
 `git_files()`, or `text_files()` filters.
 
 Record the component's upstream source URL, pinned version or commit, license,
-and any local modifications in a project-maintained English/Chinese document
+and any local modifications in a project-maintained English/Vietnamese document
 pair outside its exempt directory. Project-authored integration guides remain
 subject to the normal language and link rules. Adding an exemption does not
 require rewriting or translating the original upstream documents.
@@ -79,7 +79,7 @@ require rewriting or translating the original upstream documents.
 
 ## Placement
 
-- Keep the tracked repository root limited to the AI entry point (`AGENTS.md` and its maintained Simplified Chinese companion `AGENTS.zh_CN.md`), optional fork README files, license/build manifests, and ESP-IDF configuration.
+- Keep the tracked repository root limited to the AI entry point (`AGENTS.md` and its maintained Vietnamese companion `AGENTS.vi.md`), optional fork README files, license/build manifests, and ESP-IDF configuration.
 - Put project documentation and history in `docs/`, grouped by contribution, development, hardware, and software responsibility.
 - Put GitHub-recognized community files, templates, issue forms, and workflows in `.github/`.
 - Put reusable binary/source assets in `assets/`, project skills in `skills/`, and automation in `tools/`.
@@ -90,7 +90,7 @@ Do not create empty document scaffolding without a concrete purpose. Register ad
 
 ## Changelog ownership
 
-- Ordinary feature, application, and documentation pull requests leave `docs/CHANGELOG.md` and `docs/CHANGELOG.zh_CN.md` unchanged. They describe user-visible behavior, compatibility, and release-flow impact in the pull-request body and update the authoritative product or application documentation.
+- Ordinary feature, application, and documentation pull requests leave `docs/CHANGELOG.md` and `docs/CHANGELOG.vi.md` unchanged. They describe user-visible behavior, compatibility, and release-flow impact in the pull-request body and update the authoritative product or application documentation.
 - During release preparation, the release maintainer reviews merged pull requests since the previous release, keeps only user-visible changes, and updates both changelog languages together before creating the tag.
 - The release-preparation change places the released entries under a version-and-date heading and leaves a fresh `Unreleased` section. Existing entries under `Unreleased` are pending input for the next release and must be checked against the merged changes rather than copied blindly.
 

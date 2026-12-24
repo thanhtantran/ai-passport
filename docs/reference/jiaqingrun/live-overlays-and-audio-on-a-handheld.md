@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="live-overlays-and-audio-on-a-handheld.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="live-overlays-and-audio-on-a-handheld.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Live Overlays, Redraws and Audio on a No-FPU Handheld

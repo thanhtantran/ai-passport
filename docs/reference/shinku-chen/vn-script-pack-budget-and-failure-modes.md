@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="vn-script-pack-budget-and-failure-modes.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="vn-script-pack-budget-and-failure-modes.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Packing a Visual-Novel Script for a No-PSRAM Board

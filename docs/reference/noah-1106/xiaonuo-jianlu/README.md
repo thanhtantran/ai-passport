@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Xiaonuo Jianlu (Voice Notes & Lists)
@@ -12,7 +12,7 @@ tactile stack of cards that syncs across the card, a web UI, and AI assistants.
 ## Publish information
 
 - **Title**: Xiaonuo Jianlu · Talk-to-Note AI Lists (the listing is bilingual;
-  the Chinese half of the title is recorded in the paired `README.zh_CN.md`)
+  the Chinese half of the title is recorded in the paired `README.vi.md`)
 - **Description**: hold the button and talk; your words become neatly titled,
   auto-categorized note cards in a stack you flip through. Works offline
   (voice memos queue on-device and can be played back), syncs everywhere

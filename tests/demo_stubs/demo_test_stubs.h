@@ -149,7 +149,35 @@ esp_err_t esp_event_handler_instance_register(esp_event_base_t base, int32_t id,
 esp_err_t esp_event_handler_instance_unregister(esp_event_base_t base, int32_t id,
     esp_event_handler_instance_t instance);
 
-struct ble_gap_event { int type; };
+typedef struct { uint8_t type; uint8_t val[6]; } ble_addr_t;
+struct ble_gap_disc_desc {
+    struct ble_addr_t addr;
+    int8_t rssi;
+    uint8_t data_status;
+    uint8_t length_data;
+    const uint8_t *data;
+    uint16_t event_type;
+};
+struct ble_gap_event { int type; struct ble_gap_disc_desc disc; };
+struct ble_gap_disc_params {
+    uint8_t filter_duplicates;
+    uint8_t passive;
+    uint8_t filter_policy;
+    uint8_t limited;
+    uint16_t interval;
+    uint16_t window;
+};
+#define BLE_GAP_EVENT_DISC 2
+#define BLE_GAP_EVENT_DISC_COMPLETE 3
+#define BLE_HS_EALREADY 6
+extern unsigned test_ble_disc_starts, test_ble_disc_cancels;
+extern int test_ble_disc_result;
+extern int (*test_ble_disc_cb)(struct ble_gap_event *, void *);
+extern void *test_ble_disc_arg;
+int ble_gap_disc(uint8_t own_addr_type, int32_t duration_ms,
+    const struct ble_gap_disc_params *params,
+    int (*callback)(struct ble_gap_event *, void *), void *arg);
+int ble_gap_disc_cancel(void);
 struct ble_hs_adv_fields { int flags; const uint8_t *name; size_t name_len; int name_is_complete; };
 struct ble_gap_adv_params { int conn_mode; int disc_mode; };
 struct test_ble_hs_cfg { void (*reset_cb)(int); void (*sync_cb)(void); };

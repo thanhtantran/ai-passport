@@ -3,7 +3,7 @@ name: passport-setup
 description: Prepare or diagnose the local ESP-IDF environment for FoloToy AI Passport when onboarding, tools are missing, or toolchain activation and dependency setup fail. Not for runtime firmware crashes.
 ---
 
-<p align="right"><a href="SKILL.zh_CN.md">简体中文</a> · <strong>English</strong></p>
+<p align="right"><a href="SKILL.vi.md">Tiếng Việt</a> · <strong>English</strong></p>
 
 # Prepare the Development Environment
 

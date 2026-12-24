@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Pocket Password Card
@@ -12,7 +12,7 @@ rebuilds the identical card on any unit.
 ## Publish information
 
 - **Title**: Pocket Password Card (published in the community library under its
-  Chinese title, recorded in the [Simplified Chinese peer](README.zh_CN.md))
+  Chinese title, recorded in the [Vietnamese peer](README.vi.md))
 - **Community listing**: <https://ai-passport.folotoy.cn/plays/?slug=community-008b1882>
 - **Current version**: v1.3 (firmware is revision 8290, approved on
   2026-12-12; revision 8398, approved on 2026-12-14, corrected one sentence of the

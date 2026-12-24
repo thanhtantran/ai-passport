@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="AI_HARDWARE_DEVELOPMENT_GUIDE.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="AI_HARDWARE_DEVELOPMENT_GUIDE.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # FoloToy AI Passport Hardware Development Guide
@@ -36,7 +36,7 @@ The target is the ESP32-C3 FoloToy AI Passport with ESP-IDF 5.5.3. It has 8 MB F
 | Motion | QMI8658A on Motion only | shared I2C0 | Optional accelerometer and gyroscope driver |
 | Battery | CW2017 fuel gauge | shared I2C0, address `0x63` | Optional SOC and voltage driver |
 | Wi-Fi | 2.4 GHz station | initialized by the demo | Scan page |
-| Bluetooth LE | NimBLE peripheral | initialized by the demo | Non-connectable advertising page |
+| Bluetooth LE | NimBLE peripheral and observer | initialized by the demo | Non-connectable advertising page and scan page (Apple/Find My markers) |
 | Low power | light/deep sleep | RTC timer and GPIO0 key wake | 2 s light and 5 s deep-sleep modes |
 | Console | USB Serial/JTAG | native USB GPIO18/19 | Configured |
 
@@ -351,7 +351,7 @@ the demo test UI just to follow these examples.
 | Codec/I2S | 1 kHz tone, non-zero recording, correct playback speed, format changes, page exit |
 | Battery | plausible SOC/mV, graceful missing-device behavior, intermittent-I2C recovery |
 | Wi-Fi | visible scan count/SSID/RSSI, rescan, repeated entry/exit |
-| Bluetooth LE | phone sees `FoloPassport`, restart advertising, advertising stops on exit, repeated entry/exit |
+| Bluetooth LE | phone sees `FoloPassport`, restart advertising, advertising stops on exit, repeated entry/exit; scan page lists nearby devices with RSSI/MAC, marks Apple and Find My adverts, UP/DOWN selects, OK clears and rescans, scanning stops on exit |
 | Light/deep sleep | select with UP/DOWN; confirm the ES8311 readback passes before both modes; 2 s light sleep resumes codec/audio and backlight; for 5 s deep sleep confirm CW2017 precedes ES8311, I2S/I2C go high impedance, LCD safe levels remain held, timer wake retains the count, and audio/display work after reinitialization; measure board current in each state |
 | DMA/memory/UI | build memory report, runtime minimum heap/largest block, stable concurrent audio/display |
 

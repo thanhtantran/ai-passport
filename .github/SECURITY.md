@@ -1,4 +1,4 @@
-English | [简体中文](/.github/SECURITY.zh_CN.md)
+English | [Tiếng Việt](/.github/SECURITY.vi.md)
 
 # Security Policy
 

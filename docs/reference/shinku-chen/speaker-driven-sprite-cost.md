@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="speaker-driven-sprite-cost.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="speaker-driven-sprite-cost.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # What "the Sprite Follows the Speaker" Costs

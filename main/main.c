@@ -37,6 +37,8 @@ static const demo_entry_t DEMOS[] = {
       .key = demo_wifi_key, .start = demo_wifi_start, .stop = demo_wifi_stop },
     { .name = "BLE", .enter = demo_ble_enter, .exit = demo_ble_exit,
       .key = demo_ble_key, .start = demo_ble_start, .stop = demo_ble_stop },
+    { .name = "BLE Scan", .enter = demo_ble_scan_enter, .exit = demo_ble_scan_exit,
+      .key = demo_ble_scan_key, .start = demo_ble_scan_start, .stop = demo_ble_scan_stop },
     { .name = "Low Power", .enter = demo_low_power_enter, .exit = demo_low_power_exit,
       .key = demo_low_power_key, .start = demo_low_power_start, .stop = demo_low_power_stop },
 };
@@ -266,7 +268,8 @@ void app_main(void) {
     s_ok[3] = (bsp_battery_init() == ESP_OK);
     s_ok[4] = true;                                    // 页面内按需初始化并显示错误
     s_ok[5] = true;
-    s_ok[6] = true;
+    s_ok[6] = true;                                    // BLE Scan
+    s_ok[7] = true;
 
     if (bsp_lvgl_lock(1000)) {
         enter_menu();

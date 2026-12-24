@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="ble-voice-uplink-and-pairing.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="ble-voice-uplink-and-pairing.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # A BLE Voice Uplink Where the Phone Does the Networking

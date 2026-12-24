@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="README.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="README.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Assets
@@ -48,7 +48,7 @@ Store reusable music and sound-effect sources in `music/`.
 contains the supplied CW2017 profile for the Wanli New Energy 500 mAh cell
 (profile2, XIL40X, 2026-10-20). It is an unchanged copy of the project-supplied
 file, retained at the maintainer's request for this firmware update. Its
-original filename is recorded in the paired Chinese document. No separate
+original filename is recorded in the paired Vietnamese document. No separate
 license was included in the supplied file.
 
 The format is 80 lines of two hexadecimal digits, one byte per line in register

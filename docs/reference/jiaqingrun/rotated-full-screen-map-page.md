@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="rotated-full-screen-map-page.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="rotated-full-screen-map-page.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # A Rotated Full-Screen Map Page on a 240 × 320 Handheld

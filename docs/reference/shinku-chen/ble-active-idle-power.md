@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="ble-active-idle-power.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="ble-active-idle-power.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Idle Power Behind an Always-On BLE Link

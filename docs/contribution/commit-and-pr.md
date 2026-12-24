@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="commit-and-pr.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="commit-and-pr.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Commit and Pull Request Conventions

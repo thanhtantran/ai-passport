@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="packing-a-visual-novel-into-8mb-no-psram.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="packing-a-visual-novel-into-8mb-no-psram.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Packing a Visual Novel into 8 MB with No PSRAM

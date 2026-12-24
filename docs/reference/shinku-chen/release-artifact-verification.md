@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="release-artifact-verification.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="release-artifact-verification.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Size Static Buffers from the Panel, and Verify the Release Artifact

@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="landscape-rotation-and-deep-sleep-key-wake.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="landscape-rotation-and-deep-sleep-key-wake.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Landscape Rotation and a Deep-sleep Key Wake

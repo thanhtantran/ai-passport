@@ -1,5 +1,5 @@
 <p align="right">
-  <strong>English</strong> · <a href="newer-galgame-port-lessons.zh_CN.md">简体中文</a>
+  <strong>English</strong> · <a href="newer-galgame-port-lessons.vi.md">Tiếng Việt</a>
 </p>
 
 # Porting the Newer Galgame Batch: Reusable Lessons

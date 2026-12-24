@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="motion-input-games.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="motion-input-games.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # Using the gyroscope and accelerometer in games

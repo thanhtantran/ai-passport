@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="iram-dram-alias-and-toolchain-pitfall.zh_CN.md">简体中文</a> · <strong>English</strong>
+  <a href="iram-dram-alias-and-toolchain-pitfall.vi.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
 # When a Newer Toolchain Makes the Firmware Unbootable: IRAM and DRAM Share One SRAM
